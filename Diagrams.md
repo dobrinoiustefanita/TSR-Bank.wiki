@@ -10,6 +10,8 @@
 ### Extra-Bank Operations
 ![Extra-Bank Operations](https://i.imgur.com/nT9RfhR.png)
 
+***
+
 ## Sequence Diagrams
 ### Log-in
 ![Log-In Diagram](https://i.imgur.com/1watEuv.png)
@@ -19,6 +21,8 @@
 
 ### Transaction History
 ![Transaction History](https://i.imgur.com/YYwFP0V.png)
+
+***
 
 ## Communication Diagrams
 ### Log-in
